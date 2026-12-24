@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+<body>
+    <header>
+        <h1>Basic forms of HTML</h1>
+        <nav>
+                <a href="https://www.youtube.com/@EpicOriginsHub/">EpicOriginsHub Youtube</a>
+            
+                <a href="https://www.linkedin.com/in/hemant-wadhwa-5633b3429/">Hemant Wadhwa Linkedin</a>
+            
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <form action="/server">
+            <label for="username">Enter Username:</label>
+            <input id = "username" type="text" placeholder="Username" name="username">
+            <br><br>
+            <label for="password">Enter password:</label>
+            <input type="password" id="password" placeholder="Password" name="password">
+            <br><br>
+            <label for="dob">Enter Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+            <label for="Game">Enter your choice:</label>
+            <input type="radio" name="Game" id="cricket" value="cricket">
+            <label for="cricket">Cricket</label>
+            <input type="radio" name="Game" id="football" value="football">
+            <label for="football">Football</label>
+            <input type="radio" name="Game" id="basketball" value="basketball">
+            <label for="basketball">Basketball</label>
+            <br><br>
+            <label for="volume">Volume:</label>
+            <input type="range" min="0" max="100" step="10" id="volume" name="volume" value="20">
+            <br><br>
+            <input type="checkbox" name="tos" id="tos">
+            <label for="tos">I accept all the terms and conditions.</label>
+            <br><br>
+            <label for="feedback">Enter feedback:</label>
+            <textarea name="feedback" id="feedback" placeholder="Enter the feedback" rows="5" cols="50"></textarea>
+            <br><br>
+            <button>Submit</button>
+        </form>
+    </main>
+</body>
+</html>
